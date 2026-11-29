@@ -135,7 +135,7 @@ This portfolio is deployed on **Vercel**. The `vercel.json` file holds the deplo
 I am open to freelance projects and remote opportunities.
 
 -  Email: your-email@example.com
-- #### LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- #### LinkedIn: (https://www.linkedin.com/in/rowshanara-akhter-4a8042258/)
 - #### GitHub: [@rowshanara01](https://github.com/rowshanara01)
 
 ####  License ####
@@ -144,4 +144,4 @@ This project is opens source and available under the [MIT License](LICENSE).
 
 ---
 
-⭐ If you like this portfolio, consider giving the repository a star!
+ If you like this portfolio, consider giving the repository a star!
