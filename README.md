@@ -24,7 +24,7 @@ I am a freelance Full Stack Web Developer, who works remotely with clients to de
 
 ####  Skills about ####
 
-**Front-end**
+****Front-end****
 React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3
 
 **Back-end**
