@@ -56,7 +56,7 @@ Git, GitHub, VS Code
 - ****TypeScript** – type-safe development
 - ****Vite** – fast dev server and bundler
 - ****CSS / Tailwind CSS** – styling (keep the one you use)
-- **Bun** – package manager
+- ****Bun** – package manager
 - **Vercel** – hosting and deployment
 
 ####  Project Structure ####
