@@ -33,7 +33,7 @@ Node.js, Express.js, Laravel, Python, REST API design
 ****atabases**
 MySQL, MongoDB
 
-**8888Payments & CMS**
+****Payments & CMS**
 Stripe, SSLCommerz, WordPress
 
 ****AI Engineering**
