@@ -83,7 +83,7 @@ full-stack-web-developer---ai-engineer-portfolio/
 
 #### Steps ####
 
-1. Clone the repository
+1. Clone the repository in  the git
 
    ```bash
    git clone https://github.com/rowshanara01/full-stack-web-developer---ai-engineer-portfolio.git
