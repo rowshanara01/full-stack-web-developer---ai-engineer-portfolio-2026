@@ -54,7 +54,7 @@ Git, GitHub, VS Code
 
 - **** React **** – UI library ****
 - ****TypeScript** – type-safe development ****
-- ****Vite** – fast dev server and bundler
+- ****Vite** – fast dev server and bundler ****
 - ****CSS / Tailwind CSS** – styling (keep the one you use)
 - ****Bun** – package manager
 - ****Vercel** – hosting and deployment
