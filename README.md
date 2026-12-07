@@ -52,7 +52,7 @@ Git, GitHub, VS Code
 
 ####  Tech Stack of This Portfolio ####
 
-- ****React** – UI library
+- **** React **** – UI library ****
 - ****TypeScript** – type-safe development
 - ****Vite** – fast dev server and bundler
 - ****CSS / Tailwind CSS** – styling (keep the one you use)
