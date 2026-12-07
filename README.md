@@ -36,7 +36,7 @@ MySQL, MongoDB
 ****Payments & CMS****
 Stripe, SSLCommerz, WordPress
 
-****AI Engineering**
+****AI Engineering****
 Add your AI skills here (for example LLM integration, prompt engineering, AI APIs, chatbots)
 
 ****Tools****
