@@ -57,7 +57,7 @@ Git, GitHub, VS Code
 - ****Vite** – fast dev server and bundler ****
 - ****CSS / Tailwind CSS** – styling (keep the one you use) ****
 - ****Bun** – package manager ****
-- ****Vercel** – hosting and deployment
+- ****Vercel** – hosting and deployment ****
 
 ####  Project Structure ####
 
